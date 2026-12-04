@@ -286,9 +286,10 @@ app_ui = ui.page_fluid(
                 col_widths=(8, 4),
             ),
             ui.output_plot("cause_plot", height="500px"),
+            ui.p("When looking to see if human caused fires or natural caused fires is an important factor in the area burned, a ANOVA test showed that human vs natural caused did contribute to the variance ()"),
             ui.h6("Summary by Cause", class_="mt-3"),
             ui.output_table("cause_table"),
-            full_screen=True,
+            full_screen=True, 
         ),
         ui.card(
             ui.card_header("Prescribed Burn Within 5 Years"),
@@ -319,6 +320,7 @@ app_ui = ui.page_fluid(
                 selected="total_area_burned",
             ),
             ui.output_plot("year_plot", height="500px"),
+            ui.p("When looking to see if lightning causes fires significantly more often than other causes, a Chi2 test reveals a significant association including (Chi2 Statistic: 506.0438, P-value: <0.05) and excluding (Chi2 Statistic: 3831.4426, P-value: <0.05) the large 2020 fire outlier"),
             full_screen=True,
         ),
         ui.card(
