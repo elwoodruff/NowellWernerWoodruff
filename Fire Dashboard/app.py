@@ -267,6 +267,7 @@ map_max_date = fire_gdf["ALARM_DATE"].max().date()
 
 app_ui = ui.page_fluid(
     ui.h2("California Fire Dashboard", class_="my-3"),
+    ui.p("Welcome to our Fire Dashboard! This interactive tool is for anyone to explore fire data in California to learn more about fires that we hear about every year. The data you can explore includes causes of fires, proximity to prescribed burns, and area or duration burned by year. Use the controls below to filter the data and visualize trends in your chosen time frame between 2000 and 2025."),
     ui.layout_columns(
         ui.card(
             ui.card_header("Causes of Fires in California"),
