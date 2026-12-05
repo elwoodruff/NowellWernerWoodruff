@@ -10,8 +10,8 @@ id = "01a1f4c2-9810-4ed2-d1a0-d1765d7ec5ee"
 dashboard_url = "https://connect.posit.cloud/gwynnnowell/content/01a1f4c2-9810-4ed2-d1a0-d1765d7ec5ee"
 direct_url = "https://01a1f4c2-9810-4ed2-d1a0-d1765d7ec5ee.share.connect.posit.cloud"
 logs_url = "https://connect.posit.cloud/gwynnnowell/content/01a1f4c2-9810-4ed2-d1a0-d1765d7ec5ee/history"
-deployed_at = "2026-11-19T17:32:38.669Z"
-bundle_id = "01a1f4dd-aade-fae5-9125-cb1c9e3de1d7"
+deployed_at = "2026-12-05T18:45:28.953Z"
+bundle_id = "01a24786-0655-3e09-6f3b-702bfd1c09b2"
 files = [
     ".posit/publish/Fire Dashboard-OD0S.toml",
     ".posit/publish/deployments/deployment-V6MK.toml",
