@@ -1,14 +1,21 @@
 # NowellWernerWoodruff
-ENV 712 project
+## ENV 712 project
 
-Team Name: WoodruffWernerNowell
-Team Members:
+**Team Name:** WoodruffWernerNowell
+
+**Team Members:**
 Ella Woodruff
 Gwynn Nowell
 Nick Werner
 
-Scope:
+**Scope:**
 Our project aims to look at the factors that impact the destruction, scale and speed of fires in California from variables such as cause and location. We want our project to be an accessable dashboard that has a target audience of non-academic residents of California to spread awareness of what actually leads to these fires.
+
+# Data Access:
+Data for this project was obtained from the California Department of Forestry and Fire Protection website. Both data sets were obtained from the available downled geodatabse and either utilized as shapefiles for geospatial analyses or converted to csv's for statistical analysis.
+
+https://www.fire.ca.gov/
+
 
 # Data dictionary:
 ## Fire 25
@@ -37,6 +44,16 @@ d_PRE_CON_CLASS: metric describing how much an ecosystem has departed from its h
 d_POST_CON_CLASS: metric describing how much an ecosystem has departed from its historical natural fire regime, measured following the prescribed burn
 d_RX_CONSUM: how much fuel a prescibed burn consumed
 TREATMENT_ID: unique ID for the prescribed burn treatment
+
+# Final Scripts
+## dataimport.ipynb
+Data import script for initial df configuration and cleaning
+## _quality.ipynb
+Quality checks for fire and rxburn datasets
+## spatialanalysis.ipynb
+Geospatial analysis to compare rxburn to fire overlap.
+## dataanalysis.ipynb
+Project data analysis scripts, figure creation, and validity checks.
 
 # Instructions for Recreating Analysis
 Coding Environment Includes:
